@@ -1,0 +1,49 @@
+ __pycache__/
+*.py[cod]
+.venv/
+venv/
+gitguard-output/
+.env
+# Generated scan reports
+gitguard-output/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Private credentials
+.env
+.env.*
+*.token
+
+# Editor and system files
+.vscode/
+.DS_Store
+# Generated reports
+/gitguard-output/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+*.token
+
+# Virtual environments
+.venv/
+venv/
+gitguard-output/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.env.*
+*.token
+.vscode/
